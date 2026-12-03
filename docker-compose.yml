@@ -15,7 +15,7 @@ services:
 
   db:
     image: mariadb:10.11
-    restart: always
+    restart: unless-stopped
     environment:
       TZ: Europe/Paris
       MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASS:?DB_ROOT_PASS manquant dans le fichier .env}
